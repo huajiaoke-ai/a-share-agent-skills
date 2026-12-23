@@ -1,3 +1,8 @@
+---
+name: industry-chain
+description: Use when the user needs Industry Chain Analysis (industry-chain). Map upstream/midstream/downstream, bargaining power and cycle position. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promi
+---
+
 # Industry Chain Analysis (industry-chain)
 
 > Map upstream/midstream/downstream, bargaining power and cycle position. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

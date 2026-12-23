@@ -1,3 +1,8 @@
+---
+name: position-review
+description: Use when the user needs Position Review (position-review). Compare original thesis with current facts. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all d
+---
+
 # Position Review (position-review)
 
 > Compare original thesis with current facts. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

@@ -1,3 +1,8 @@
+---
+name: technical-trend
+description: Use when the user needs Trend, Volume & Price (technical-trend). Disciplined description of trend, volume-price and levels. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no return
+---
+
 # Trend, Volume & Price (technical-trend)
 
 > Disciplined description of trend, volume-price and levels. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

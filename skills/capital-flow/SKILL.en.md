@@ -1,3 +1,8 @@
+---
+name: capital-flow
+description: Use when the user needs Capital Flows & Northbound (capital-flow). Read northbound, margin and ETF flows correctly. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify 
+---
+
 # Capital Flows & Northbound (capital-flow)
 
 > Read northbound, margin and ETF flows correctly. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

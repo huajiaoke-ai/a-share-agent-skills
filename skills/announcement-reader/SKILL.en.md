@@ -1,3 +1,8 @@
+---
+name: announcement-reader
+description: Use when the user needs Announcement Reader (announcement-reader). Read long announcements in minutes: facts, amounts, impact, red flags. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promis
+---
+
 # Announcement Reader (announcement-reader)
 
 > Read long announcements in minutes: facts, amounts, impact, red flags. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

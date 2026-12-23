@@ -1,3 +1,8 @@
+---
+name: daily-briefing
+description: Use when the user needs Daily Market Briefing (daily-briefing). Structured pre-open / post-close daily briefing. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify 
+---
+
 # Daily Market Briefing (daily-briefing)
 
 > Structured pre-open / post-close daily briefing. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

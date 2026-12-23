@@ -1,3 +1,8 @@
+---
+name: investor-timeline
+description: Use when the user needs Investor Statement Timeline (investor-timeline). Organize an investor's public statements chronologically and check them. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and prom
+---
+
 # Investor Statement Timeline (investor-timeline)
 
 > Organize an investor's public statements chronologically and check them. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

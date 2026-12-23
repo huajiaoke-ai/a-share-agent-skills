@@ -1,3 +1,8 @@
+---
+name: financial-statements
+description: Use when the user needs Financial Statements Analysis (financial-statements). Cross-check income statement, balance sheet and cash flow. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no return
+---
+
 # Financial Statements Analysis (financial-statements)
 
 > Cross-check income statement, balance sheet and cash flow. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

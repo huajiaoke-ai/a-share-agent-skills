@@ -1,3 +1,8 @@
+---
+name: news-event
+description: Use when the user needs Event-Driven Analysis (news-event). Break down events and expectation gaps. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data 
+---
+
 # Event-Driven Analysis (news-event)
 
 > Break down events and expectation gaps. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

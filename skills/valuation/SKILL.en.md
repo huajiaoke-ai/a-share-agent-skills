@@ -1,3 +1,8 @@
+---
+name: valuation
+description: Use when the user needs Valuation Methods (valuation). When PE/PB/PS/DCF apply, and sensitivity analysis. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verif
+---
+
 # Valuation Methods (valuation)
 
 > When PE/PB/PS/DCF apply, and sensitivity analysis. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

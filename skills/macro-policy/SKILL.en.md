@@ -1,3 +1,8 @@
+---
+name: macro-policy
+description: Use when the user needs Macro & Policy Reading (macro-policy). Trace how monetary, fiscal and industrial policies transmit. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no retu
+---
+
 # Macro & Policy Reading (macro-policy)
 
 > Trace how monetary, fiscal and industrial policies transmit. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

@@ -1,3 +1,8 @@
+---
+name: risk-checklist
+description: Use when the user needs Risk Checklist (risk-checklist). Systematic pre-buy and holding risk review. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all d
+---
+
 # Risk Checklist (risk-checklist)
 
 > Systematic pre-buy and holding risk review. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.

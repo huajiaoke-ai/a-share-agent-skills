@@ -1,3 +1,8 @@
+---
+name: research-report
+description: Use when the user needs Research Report Teardown (research-report). Teardown assumptions, sources and stance of research reports. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no ret
+---
+
 # Research Report Teardown (research-report)
 
 > Teardown assumptions, sources and stance of research reports. This skill documents research methods only. It is not investment advice, does not predict price moves, does not recommend specific stocks, and promises no returns. Verify all data against original public disclosures.
